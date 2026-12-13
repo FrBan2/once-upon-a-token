@@ -1,0 +1,19 @@
+# Once Upon a Token
+# Tested with Python 3.11.9
+
+# Model architecture and training
+torch==2.14.1
+
+# Dataset preparation and tokenization
+datasets==5.1.0
+tokenizers==0.23.3
+
+# Numerical processing and experimental analysis
+numpy==2.4.6
+pandas==3.1.0
+
+# Visualization
+matplotlib==3.11.2
+
+# Training progress
+tqdm==4.70.1
